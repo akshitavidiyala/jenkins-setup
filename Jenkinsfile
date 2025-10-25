@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/akshitavidiyala/jenkins-setup.git'
+                git url: 'https://github.com/akshitavidiyala/jenkins-setup.git', branch: 'main'
             }
         }
 
@@ -36,4 +36,5 @@ pipeline {
         }
     }
 }
+
 
